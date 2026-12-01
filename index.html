@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Anime Glass
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body class="home">
+  <div aria-hidden="true" class="stars">
+  </div>
+  <a aria-label="Configurações" class="settings-link" href="settings.html">
+   <svg viewbox="0 0 24 24">
+    <circle cx="12" cy="5" r="1.6">
+    </circle>
+    <circle cx="12" cy="12" r="1.6">
+    </circle>
+    <circle cx="12" cy="19" r="1.6">
+    </circle>
+   </svg>
+  </a>
+  <main>
+   <div id="clock">
+    00:00
+   </div>
+   <div id="date">
+   </div>
+   <form action="https://www.google.com/search" id="search">
+    <input aria-label="Pesquisar" name="q" placeholder="Pesquisar na internet…" required="" type="search"/>
+    <button aria-label="Pesquisar">
+     ⌕
+    </button>
+   </form>
+   <nav id="links">
+   </nav>
+   <hr class="glass-divider"/>
+   <section class="glass widget weather">
+    <div class="widget-heading">
+     <span>
+      ☀
+     </span>
+     Clima
+     <button aria-label="Atualizar clima" class="small" id="weatherRefresh">
+      ↻
+     </button>
+    </div>
+    <div class="weather-value" id="weatherValue">
+     —°
+    </div>
+    <div class="muted" id="weatherDetail">
+     Defina sua cidade nas configurações.
+    </div>
+   </section>
+   <section class="glass widget">
+    <div class="widget-heading">
+     ♫ Music Player
+     <label class="small upload">
+      ＋
+      <input accept="audio/*" aria-label="Adicionar músicas" id="musicFiles" multiple="" type="file"/>
+     </label>
+    </div>
+    <div class="track" id="trackName">
+     Nenhuma música selecionada
+    </div>
+    <input aria-label="Progresso da música" id="progress" max="100" min="0" type="range" value="0"/>
+    <div class="time-row">
+     <span id="elapsed">
+      0:00
+     </span>
+     <span id="duration">
+      0:00
+     </span>
+    </div>
+    <div class="player-controls">
+     <button aria-label="Anterior" id="prev">
+      ⏮
+     </button>
+     <button aria-label="Reproduzir" class="play" id="play">
+      ▶
+     </button>
+     <button aria-label="Próxima" id="next">
+      ⏭
+     </button>
+    </div>
+    <audio id="audio">
+    </audio>
+   </section>
+   <section class="glass widget">
+    <div class="widget-heading">
+     ◷ Recentes
+     <button class="small" id="clearHistory">
+      Limpar
+     </button>
+    </div>
+    <div class="muted" id="history">
+     Nenhum acesso recente
+    </div>
+   </section>
+  </main>
+  <dialog id="addDialog">
+   <div class="dialog-inner">
+    <h2>
+     Novo atalho
+    </h2>
+    <label>
+     Nome
+     <input id="siteName" placeholder="Ex.: Vivaldi"/>
+    </label>
+    <label>
+     Endereço
+     <input id="siteUrl" placeholder="https://vivaldi.com"/>
+    </label>
+    <p id="siteError" role="alert">
+    </p>
+    <div class="actions">
+     <button id="cancelAdd">
+      Cancelar
+     </button>
+     <button id="saveAdd">
+      Adicionar
+     </button>
+    </div>
+   </div>
+  </dialog>
+  <script src="shared.js">
+  </script>
+  <script src="script.js">
+  </script>
+ </body>
+</html>

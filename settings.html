@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Configurações · Anime Glass
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body class="settings">
+  <main>
+   <header class="settings-header">
+    <a aria-label="Voltar" class="back" href="index.html">
+     ←
+    </a>
+    <button aria-label="Alternar tema" class="theme-button" id="theme">
+     ☀
+    </button>
+   </header>
+   <p class="eyebrow">
+    A N I M E  G L A S S
+   </p>
+   <h1>
+    Configurações
+   </h1>
+   <p class="muted">
+    Seu espaço, do seu jeito.
+   </p>
+   <h2 class="section-label">
+    Control Center
+   </h2>
+   <details>
+    <summary>
+     <span class="tile">
+      ▧
+     </span>
+     <span>
+      Wallpaper
+      <small>
+       Imagens, GIFs e vídeos
+      </small>
+     </span>
+    </summary>
+    <div class="options">
+     <label class="file-button">
+      Importar wallpaper
+      <input accept="image/*,video/*" id="wall" type="file"/>
+     </label>
+     <button id="removeWall">
+      Restaurar fundo original
+     </button>
+    </div>
+   </details>
+   <details>
+    <summary>
+     <span class="tile">
+      ◐
+     </span>
+     <span>
+      Aparência
+      <small>
+       Temas e cores
+      </small>
+     </span>
+    </summary>
+    <div class="options">
+     <label>
+      Tema das configurações
+      <select id="themeSelect">
+       <option value="dark">
+        Escuro
+       </option>
+       <option value="light">
+        Claro
+       </option>
+      </select>
+     </label>
+     <label>
+      Cor dos textos iniciais
+      <input id="color" type="color"/>
+     </label>
+    </div>
+   </details>
+   <details>
+    <summary>
+     <span class="tile">
+      ✧
+     </span>
+     <span>
+      Animações
+      <small>
+       Partículas do fundo
+      </small>
+     </span>
+    </summary>
+    <div class="options">
+     <label class="switch-row">
+      Exibir partículas
+      <input id="stars" type="checkbox"/>
+     </label>
+    </div>
+   </details>
+   <details>
+    <summary>
+     <span class="tile">
+      ♫
+     </span>
+     <span>
+      Sons
+      <small>
+       Áudio de interação
+      </small>
+     </span>
+    </summary>
+    <div class="options">
+     <label class="switch-row">
+      Som de toque
+      <input id="sound" type="checkbox"/>
+     </label>
+     <label>
+      Volume
+      <input id="volume" max="100" min="0" type="range"/>
+     </label>
+     <label class="file-button">
+      Importar áudio
+      <input accept="audio/*" id="soundFile" type="file"/>
+     </label>
+     <button id="removeSound">
+      Usar som padrão
+     </button>
+    </div>
+   </details>
+   <details>
+    <summary>
+     <span class="tile">
+      ▱
+     </span>
+     <span>
+      Transparência
+      <small>
+       Opacidade e desfoque
+      </small>
+     </span>
+    </summary>
+    <div class="options">
+     <label>
+      Opacidade
+      <output id="opacityOut">
+      </output>
+      <input id="opacity" max="85" min="0" type="range"/>
+     </label>
+     <label>
+      Desfoque
+      <output id="blurOut">
+      </output>
+      <input id="blur" max="40" min="0" type="range"/>
+     </label>
+    </div>
+   </details>
+   <details>
+    <summary>
+     <span class="tile">
+      ☀
+     </span>
+     <span>
+      Widgets
+      <small>
+       Clima e cidade
+      </small>
+     </span>
+    </summary>
+    <div class="options">
+     <label>
+      Cidade
+      <input id="city" placeholder="Ex.: Ubatuba" type="text"/>
+     </label>
+     <button id="saveCity">
+      Salvar cidade
+     </button>
+    </div>
+   </details>
+   <details>
+    <summary>
+     <span class="tile">
+      ⊞
+     </span>
+     <span>
+      Hub
+      <small>
+       Gerenciar atalhos
+      </small>
+     </span>
+    </summary>
+    <div class="options" id="manageSites">
+    </div>
+    <div class="options">
+     <button id="resetSites">
+      Restaurar atalhos originais
+     </button>
+    </div>
+   </details>
+   <details>
+    <summary>
+     <span class="tile">
+      ⌕
+     </span>
+     <span>
+      Pesquisa
+      <small>
+       Mecanismo de busca
+      </small>
+     </span>
+    </summary>
+    <div class="options">
+     <select id="engine">
+      <option>
+       Google
+      </option>
+      <option>
+       Bing
+      </option>
+      <option>
+       DuckDuckGo
+      </option>
+     </select>
+    </div>
+   </details>
+   <p class="muted" id="status" role="status">
+   </p>
+  </main>
+  <script src="shared.js">
+  </script>
+  <script src="settings.js">
+  </script>
+ </body>
+</html>
